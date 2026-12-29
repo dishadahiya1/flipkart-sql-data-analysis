@@ -180,5 +180,46 @@ select * from returns;
 select distinct(monthname(signup_date)) from customers;
 
 
+use flipkart_clean;
+
+-- 1. get all the data of customers
+select * from customers;
+
+
+-- 2. get all the customers who are aged above 45, then count how many of them are our plus_member
+select
+count(*)
+from customers
+where age > 45 and is_plus_member = 1;
+
+
+-- 3. make a new column on the same (on temp. basis), which shows the data like:
+-- Harsh Sharma // 33 // Delhi
+-- Mansi Aggarwal // 42 // Kerala
+
+select
+concat(customer_name, " // ",age," // ", state, " // " ) as customer_details
+from customers;
+
+
+-- 4. avg age of every state
+select
+ state , avg(age) as avg_age
+from customers
+group by state;
+
+
+-- 5. calculate the gender wise customers
+select
+ gender , count(*) as total_customers
+from customers
+group by gender;
+
+
+-- 6. fetch out all the plus membersip people
+select
+*
+from customers
+where is_plus_member = 1;
 
 
