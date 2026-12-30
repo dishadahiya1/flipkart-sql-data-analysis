@@ -2,13 +2,13 @@
 
 ## Project Overview
 
-This project focuses on analysing Flipkart's e-commerce data using **MySQL** to explore customer behaviour, product performance, order trends, and return patterns.
+This project focuses on analysing Flipkart's e-commerce data using **MySQL** to explore customer behaviour, product performance, sales trends, and return patterns.
 
-The project involves working with multiple relational tables, performing data cleaning, and writing SQL queries to extract meaningful business insights from a large dataset.
+The project involves working with multiple relational tables, preparing raw datasets, and applying SQL concepts to extract meaningful business insights and understand e-commerce operations.
 
 ## Dataset Overview
 
-The database contains **975,072 records** distributed across five tables.
+The database contains **975,072 records** distributed across five relational tables.
 
 | Table | Records |
 |---|---:|
@@ -21,35 +21,67 @@ The database contains **975,072 records** distributed across five tables.
 
 ## Tools & Technologies
 
-- MySQL
-- MySQL Workbench
-- SQL
+- **Database:** MySQL
+- **Environment:** MySQL Workbench
+- **Language:** SQL
 
 ## Database Structure
 
 The project uses five relational tables:
 
-1. **Customers** – Customer-related information.
-2. **Products** – Product details and attributes.
+1. **Customers** – Customer-related information and details.
+2. **Products** – Product information, categories, and attributes.
 3. **Orders** – Order-level transaction information.
-4. **Order Items** – Individual products associated with orders.
+4. **Order Items** – Individual products associated with customer orders.
 5. **Returns** – Information related to returned products and orders.
 
-
-## Data Preparation
+## Data Preparation & Cleaning
 
 Before performing analysis, the imported CSV datasets were prepared using SQL techniques.
 
 Key preparation activities included:
 
-- Importing multiple CSV files into MySQL.
+- Importing multiple CSV datasets into MySQL.
 - Handling missing and empty values.
-- Using NULLIF() to convert empty strings into NULL values.
-- Applying TRIM() to remove unwanted whitespace.
-- Preparing tables for relational analysis.
+- Using `NULLIF()` to convert empty strings into `NULL` values.
+- Applying `TRIM()` to remove unwanted whitespace.
+- Preparing relational tables for accurate analysis.
+
+## SQL Concepts & Techniques
+
+The project applies the following SQL concepts:
+
+- SELECT, WHERE, ORDER BY
+- Aggregate Functions (`SUM()`, `AVG()`, `COUNT()`, etc.)
+- GROUP BY and HAVING
+- Joins (INNER JOIN, LEFT JOIN)
+- Subqueries
+- Common Table Expressions (CTEs)
+- Window Functions
+- CASE Statements
+- Date and String Functions
+- Views
 
 ## Project Objectives
 
-The project explores different aspects of e-commerce operations, including:
+The analysis explores different aspects of e-commerce operations, including:
 
-- Customer-level analysis.
+- **Customer Analysis:** Understanding customer activity, purchasing behaviour, and order patterns.
+- **Product Performance:** Identifying products and categories based on sales performance.
+- **Sales Analysis:** Evaluating revenue, order trends, and transaction patterns.
+- **Return Analysis:** Examining product returns and identifying return-related patterns.
+- **Business Insights:** Using SQL queries to identify trends and support data-driven decision-making.
+
+## Key Learnings
+
+Through this project, I gained practical experience in:
+
+- Working with large relational datasets in MySQL.
+- Cleaning and preparing raw CSV data using SQL.
+- Understanding relationships between multiple database tables.
+- Writing analytical queries using joins, CTEs, subqueries, and window functions.
+- Exploring business questions through structured SQL analysis.
+
+## Project Status
+
+<text>Ongoing – Exploring e-commerce data and developing SQL-based business insights.</text>
