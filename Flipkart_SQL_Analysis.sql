@@ -222,4 +222,42 @@ select
 from customers
 where is_plus_member = 1;
 
+-- 7. get all the plus members people in every gender
 
+select
+gender, count(*) as total_customers
+from customers
+where is_plus_member = 1
+group by gender;
+
+-- from -> where -> group by -> ....select
+
+
+ -- 8. we want to know gender wise, whether the customer is plus or not
+
+select
+gender, is_plus_member, count(*) as total_cases
+from customers
+group by gender, is_plus_member
+order by total_cases;
+
+
+-- 9. from theabove result, get all the combinations, where we have total_cases above 10000
+
+select
+gender, is_plus_member, count(*) as total_cases
+from customers
+group by gender, is_plus_member
+having total_cases > 10000
+order by gender, is_plus_member;
+
+-- where -> mainly used to filter the rows based on the conditions like logical op.(and,or,not) comparison op. (>,<,=,!=)
+
+-- having -> used to filter the groups
+
+-- 10. find the total items and the total quantities in every order
+
+select
+order_id, count(order_item_id) as total_items , sum(quantity) as total_quantity 
+from order_items
+group by order_id;
