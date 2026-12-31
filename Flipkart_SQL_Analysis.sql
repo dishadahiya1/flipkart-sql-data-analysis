@@ -261,3 +261,20 @@ select
 order_id, count(order_item_id) as total_items , sum(quantity) as total_quantity 
 from order_items
 group by order_id;
+
+-- 11. find how many orders are delivered in the month of april , 2022
+-- (order_items)   (unique count of orders)
+
+select
+count(distinct order_id) as total_orders 
+from order_items
+where monthname(delivered_date) = "April" and year(delivered_date) = 2022 and item_status = "Delivered";
+
+-- 12. get all the order_items data where we have review rating is not present
+
+select
+*
+from order_items 
+where review_rating is null;
+
+
