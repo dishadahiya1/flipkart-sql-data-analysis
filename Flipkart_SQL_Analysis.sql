@@ -277,4 +277,18 @@ select
 from order_items 
 where review_rating is null;
 
+-- is -> a special operator to handle the null value cases
 
+-- 13. from the products table get all the "sunscreen" products
+
+select
+*
+from products
+where product_name like "%sunscreen%";
+
+-- 14. get all the products with the brand name as "Nivea" at the starting
+
+select
+*
+from products
+where product_name  like "%nivea%";
