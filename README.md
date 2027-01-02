@@ -2,9 +2,11 @@
 
 ## Project Overview
 
-This project focuses on analysing Flipkart's e-commerce data using **MySQL** to explore customer behaviour, product performance, sales trends, and return patterns.
+This project focuses on analysing e-commerce data using **MySQL** to explore customer behaviour, product performance, sales trends, and return patterns.
 
-The project involves working with multiple relational tables, preparing raw datasets, and applying SQL concepts to extract meaningful business insights and understand e-commerce operations.
+The project involves working with a relational database containing **975,072 records across five tables**. SQL is used to clean and prepare raw data, establish relationships between tables, and perform analytical queries to extract meaningful business insights.
+
+Through this project, I explore different aspects of e-commerce operations and apply SQL concepts to answer business-related questions using structured data analysis.
 
 ## Dataset Overview
 
@@ -23,21 +25,24 @@ The database contains **975,072 records** distributed across five relational tab
 
 - **Database:** MySQL
 - **Environment:** MySQL Workbench
-- **Language:** SQL
+- **Query Language:** SQL
+- **Data Format:** CSV
 
 ## Database Structure
 
 The project uses five relational tables:
 
-1. **Customers** – Customer-related information and details.
-2. **Products** – Product information, categories, and attributes.
-3. **Orders** – Order-level transaction information.
-4. **Order Items** – Individual products associated with customer orders.
-5. **Returns** – Information related to returned products and orders.
+1. **Customers:** Contains customer information and related details.
+2. **Products:** Stores product information, categories, and attributes.
+3. **Orders:** Contains order-level transaction information.
+4. **Order Items:** Stores individual products associated with customer orders.
+5. **Returns:** Contains information about returned products and orders.
+
+These tables are connected through relational keys, allowing analysis across customers, products, transactions, and returns.
 
 ## Data Preparation & Cleaning
 
-Before performing analysis, the imported CSV datasets were prepared using SQL techniques.
+Before performing the analysis, raw CSV datasets were imported and prepared using SQL techniques.
 
 Key preparation activities included:
 
@@ -46,20 +51,30 @@ Key preparation activities included:
 - Using `NULLIF()` to convert empty strings into `NULL` values.
 - Applying `TRIM()` to remove unwanted whitespace.
 - Preparing relational tables for accurate analysis.
+- Reviewing data formats and consistency before querying.
 
 ## SQL Concepts & Techniques
 
 The project applies the following SQL concepts:
 
+### Basic SQL
+
 - SELECT, WHERE, ORDER BY
-- Aggregate Functions (`SUM()`, `AVG()`, `COUNT()`, etc.)
+- DISTINCT and LIMIT
+- Aggregate Functions (`SUM()`, `AVG()`, `COUNT()`, MIN(), MAX())
+
+### Intermediate SQL
+
 - GROUP BY and HAVING
 - Joins (INNER JOIN, LEFT JOIN)
 - Subqueries
-- Common Table Expressions (CTEs)
-- Window Functions
 - CASE Statements
 - Date and String Functions
+
+### Advanced SQL
+
+- Common Table Expressions (CTEs)
+- Window Functions
 - Views
 
 ## Project Objectives
@@ -67,21 +82,26 @@ The project applies the following SQL concepts:
 The analysis explores different aspects of e-commerce operations, including:
 
 - **Customer Analysis:** Understanding customer activity, purchasing behaviour, and order patterns.
-- **Product Performance:** Identifying products and categories based on sales performance.
+- **Product Performance:** Exploring product and category-level sales performance.
 - **Sales Analysis:** Evaluating revenue, order trends, and transaction patterns.
 - **Return Analysis:** Examining product returns and identifying return-related patterns.
-- **Business Insights:** Using SQL queries to identify trends and support data-driven decision-making.
+- **Business Insights:** Applying SQL queries to identify trends and support data-driven decision-making.
 
-## Key Learnings
+## Key Learning Outcomes
 
 Through this project, I gained practical experience in:
 
 - Working with large relational datasets in MySQL.
-- Cleaning and preparing raw CSV data using SQL.
+- Importing and preparing raw CSV data.
+- Cleaning data using SQL functions.
 - Understanding relationships between multiple database tables.
-- Writing analytical queries using joins, CTEs, subqueries, and window functions.
+- Writing queries using different types of joins.
+- Applying CTEs, subqueries, and window functions.
+- Using aggregate functions to summarize business data.
 - Exploring business questions through structured SQL analysis.
 
 ## Project Status
 
-<text>Ongoing – Exploring e-commerce data and developing SQL-based business insights.</text>
+**Ongoing**
+
+This project is continuously updated as I work through additional analytical questions, practise SQL techniques, and develop further insights into e-commerce operations.
