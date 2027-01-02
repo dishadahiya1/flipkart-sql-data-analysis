@@ -292,3 +292,18 @@ select
 *
 from products
 where product_name  like "%nivea%";
+
+
+-- 15. get all the products which have "100 ml" in there product names
+
+select
+*
+from products
+where product_name like "%100 ml%";
+
+-- 16. get all the unique sellers, who have 521 in there 3rd place of id's
+
+select
+distinct *
+from products
+ where seller_id like "___521%";
